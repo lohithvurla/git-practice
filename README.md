@@ -1,8 +1,8 @@
-# git-practice
-My Git learning and branching practice repository
+## Git Workflow Practice
 
-- Git fundamentals
-- Branching and merging
-- Commit management
-- GitHub collaboration
-- Version control workflows
+This repository demonstrates:
+- Feature branches
+- Pull requests
+- Code reviews
+- Branch merging
+- Merge conflict resolution
