@@ -6,3 +6,5 @@ This repository demonstrates:
 - Code reviews
 - Branch merging
 - Merge conflict resolution
+
+-> Learning Git merge strategies.
