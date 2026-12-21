@@ -7,4 +7,4 @@ This repository demonstrates:
 - Branch merging
 - Merge conflict resolution
 
--> Learning Git merge strategies.
+-> Learning Git merge strategies from branch 2.
